@@ -6,7 +6,7 @@ val json_kotlin_test_version: String by project
 plugins {
     application
     id("org.jetbrains.kotlin.plugin.serialization") version "2.0.0"
-    kotlin("jvm") version "2.0.0"
+    kotlin("jvm") version "2.5.0"
 }
 
 group = "com.sigius"
